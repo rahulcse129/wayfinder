@@ -1,0 +1,354 @@
+{
+  "version": {
+    "Browser": "Chrome/142.0.7444.176",
+    "Protocol-Version": "1.3",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/142.0.0.0 Safari/537.36",
+    "V8-Version": "14.2.231.21",
+    "WebKit-Version": "537.36 (@c128b60bcfa95fd7050b7241c5289967d4ee077c)",
+    "webSocketDebuggerUrl": "ws://127.0.0.1:9225/devtools/browser/b62ae633-0cef-40e3-bba7-80e5384b2a50"
+  },
+  "state": {
+    "url": "https://wayfinder.soundtransit.onebusawaycloud.com/",
+    "title": "500 — Server error",
+    "text": "Skip to main content\nOneBusAway\nEnglish\n\n500\n\nServer error\n\nSomething went wrong on our end. Please try again later.\n\nInternal Error\n\nGo home\nGo back",
+    "storage": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+  },
+  "events": [
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 ()",
+          "timestamp": 1798266944376.634,
+          "url": "https://wayfinder.soundtransit.onebusawaycloud.com/favicon.png",
+          "networkRequestId": "2284.44"
+        }
+      }
+    },
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "other",
+          "level": "warning",
+          "text": "<meta name=\"apple-mobile-web-app-capable\" content=\"yes\"> is deprecated. Please include <meta name=\"mobile-web-app-capable\" content=\"yes\">",
+          "timestamp": 1798266944989.299,
+          "url": "https://wayfinder.soundtransit.onebusawaycloud.com/"
+        }
+      }
+    },
+    {
+      "method": "Runtime.consoleAPICalled",
+      "params": {
+        "type": "warning",
+        "args": [
+          {
+            "type": "string",
+            "value": "Failed to load favorites from localStorage:"
+          },
+          {
+            "type": "object",
+            "subtype": "error",
+            "className": "DOMException",
+            "description": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.\n    at https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/AccordionItem.BktZraFI.js:1:7058",
+            "objectId": "-8799218565367666087.2.1",
+            "preview": {
+              "type": "object",
+              "subtype": "error",
+              "description": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.\n    at https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/AccordionItem.BktZraFI.js:1:7058",
+              "overflow": false,
+              "properties": [
+                {
+                  "name": "stack",
+                  "type": "string",
+                  "value": "SecurityError: Failed to read the 'localStorage' p…immutable/chunks/AccordionItem.BktZraFI.js:1:7058"
+                },
+                {
+                  "name": "code",
+                  "type": "number",
+                  "value": "18"
+                },
+                {
+                  "name": "name",
+                  "type": "string",
+                  "value": "SecurityError"
+                },
+                {
+                  "name": "message",
+                  "type": "string",
+                  "value": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+                }
+              ]
+            }
+          }
+        ],
+        "executionContextId": 2,
+        "timestamp": 1798266945029.676,
+        "stackTrace": {
+          "callFrames": [
+            {
+              "functionName": "er",
+              "scriptId": "15",
+              "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/AccordionItem.BktZraFI.js",
+              "lineNumber": 0,
+              "columnNumber": 6212
+            },
+            {
+              "functionName": "",
+              "scriptId": "15",
+              "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/AccordionItem.BktZraFI.js",
+              "lineNumber": 0,
+              "columnNumber": 7057
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "Runtime.consoleAPICalled",
+      "params": {
+        "type": "warning",
+        "args": [
+          {
+            "type": "string",
+            "value": "Unable to read locale from localStorage:"
+          },
+          {
+            "type": "string",
+            "value": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+          }
+        ],
+        "executionContextId": 2,
+        "timestamp": 1798266945042.247,
+        "stackTrace": {
+          "callFrames": [
+            {
+              "functionName": "za",
+              "scriptId": "32",
+              "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/index.oMjK3M1B.js",
+              "lineNumber": 0,
+              "columnNumber": 19223
+            },
+            {
+              "functionName": "",
+              "scriptId": "32",
+              "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/index.oMjK3M1B.js",
+              "lineNumber": 0,
+              "columnNumber": 19350
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "Runtime.consoleAPICalled",
+      "params": {
+        "type": "error",
+        "args": [
+          {
+            "type": "object",
+            "subtype": "error",
+            "className": "DOMException",
+            "description": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.\n    at https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/nodes/2.MCjC6b0f.js:6:12104",
+            "objectId": "-8799218565367666087.2.2",
+            "preview": {
+              "type": "object",
+              "subtype": "error",
+              "description": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.\n    at https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/nodes/2.MCjC6b0f.js:6:12104",
+              "overflow": false,
+              "properties": [
+                {
+                  "name": "stack",
+                  "type": "string",
+                  "value": "SecurityError: Failed to read the 'localStorage' p…ud.com/_app/immutable/nodes/2.MCjC6b0f.js:6:12104"
+                },
+                {
+                  "name": "code",
+                  "type": "number",
+                  "value": "18"
+                },
+                {
+                  "name": "name",
+                  "type": "string",
+                  "value": "SecurityError"
+                },
+                {
+                  "name": "message",
+                  "type": "string",
+                  "value": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+                }
+              ]
+            }
+          }
+        ],
+        "executionContextId": 2,
+        "timestamp": 1798266945058.268,
+        "stackTrace": {
+          "callFrames": [
+            {
+              "functionName": "handleError",
+              "scriptId": "8",
+              "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/entry/app.Bn7kLbmY.js",
+              "lineNumber": 1,
+              "columnNumber": 3858
+            },
+            {
+              "functionName": "$",
+              "scriptId": "14",
+              "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/entry.IjwGRoYP.js",
+              "lineNumber": 0,
+              "columnNumber": 24165
+            },
+            {
+              "functionName": "_n",
+              "scriptId": "14",
+              "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/entry.IjwGRoYP.js",
+              "lineNumber": 0,
+              "columnNumber": 28672
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "Runtime.exceptionThrown",
+      "params": {
+        "timestamp": 1798266945180.035,
+        "exceptionDetails": {
+          "exceptionId": 1,
+          "text": "Uncaught (in promise)",
+          "lineNumber": 0,
+          "columnNumber": 69801,
+          "scriptId": "26",
+          "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/nodes/0.CaDRjmve.js",
+          "stackTrace": {
+            "callFrames": [
+              {
+                "functionName": "",
+                "scriptId": "26",
+                "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/nodes/0.CaDRjmve.js",
+                "lineNumber": 0,
+                "columnNumber": 69801
+              },
+              {
+                "functionName": "cn",
+                "scriptId": "5",
+                "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js",
+                "lineNumber": 0,
+                "columnNumber": 14827
+              },
+              {
+                "functionName": "",
+                "scriptId": "27",
+                "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/index-client.BjCVOFBH.js",
+                "lineNumber": 0,
+                "columnNumber": 1236
+              },
+              {
+                "functionName": "on",
+                "scriptId": "5",
+                "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js",
+                "lineNumber": 0,
+                "columnNumber": 12506
+              },
+              {
+                "functionName": "ut",
+                "scriptId": "5",
+                "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js",
+                "lineNumber": 0,
+                "columnNumber": 13385
+              },
+              {
+                "functionName": "Xn",
+                "scriptId": "5",
+                "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js",
+                "lineNumber": 0,
+                "columnNumber": 13817
+              },
+              {
+                "functionName": "_n",
+                "scriptId": "5",
+                "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js",
+                "lineNumber": 0,
+                "columnNumber": 13683
+              },
+              {
+                "functionName": "Jn",
+                "scriptId": "5",
+                "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js",
+                "lineNumber": 0,
+                "columnNumber": 14392
+              },
+              {
+                "functionName": "j",
+                "scriptId": "31",
+                "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/legacy-client.CjIxM9KL.js",
+                "lineNumber": 0,
+                "columnNumber": 1115
+              },
+              {
+                "functionName": "",
+                "scriptId": "31",
+                "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/legacy-client.CjIxM9KL.js",
+                "lineNumber": 0,
+                "columnNumber": 535
+              },
+              {
+                "functionName": "it",
+                "scriptId": "14",
+                "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/entry.IjwGRoYP.js",
+                "lineNumber": 0,
+                "columnNumber": 14498
+              },
+              {
+                "functionName": "_n",
+                "scriptId": "14",
+                "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/entry.IjwGRoYP.js",
+                "lineNumber": 0,
+                "columnNumber": 28756
+              }
+            ]
+          },
+          "exception": {
+            "type": "object",
+            "subtype": "error",
+            "className": "DOMException",
+            "description": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.\n    at https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/nodes/0.CaDRjmve.js:1:69802\n    at cn (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js:1:14828)\n    at https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/index-client.BjCVOFBH.js:1:1237\n    at on (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js:1:12507)\n    at ut (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js:1:13386)\n    at Xn (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js:1:13818)\n    at _n (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js:1:13684)\n    at Jn (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js:1:14393)\n    at new j (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/legacy-client.CjIxM9KL.js:1:1116)\n    at new <anonymous> (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/legacy-client.CjIxM9KL.js:1:536)",
+            "objectId": "-8799218565367666087.2.3",
+            "preview": {
+              "type": "object",
+              "subtype": "error",
+              "description": "SecurityError: Failed to read the 'localStorage' property from 'Window': Access is denied for this document.\n    at https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/nodes/0.CaDRjmve.js:1:69802\n    at cn (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js:1:14828)\n    at https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/index-client.BjCVOFBH.js:1:1237\n    at on (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js:1:12507)\n    at ut (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js:1:13386)\n    at Xn (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js:1:13818)\n    at _n (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js:1:13684)\n    at Jn (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/runtime.DP-lEQOT.js:1:14393)\n    at new j (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/legacy-client.CjIxM9KL.js:1:1116)\n    at new <anonymous> (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/legacy-client.CjIxM9KL.js:1:536)",
+              "overflow": false,
+              "properties": [
+                {
+                  "name": "stack",
+                  "type": "string",
+                  "value": "SecurityError: Failed to read the 'localStorage' p…immutable/chunks/legacy-client.CjIxM9KL.js:1:536)"
+                },
+                {
+                  "name": "code",
+                  "type": "number",
+                  "value": "18"
+                },
+                {
+                  "name": "name",
+                  "type": "string",
+                  "value": "SecurityError"
+                },
+                {
+                  "name": "message",
+                  "type": "string",
+                  "value": "Failed to read the 'localStorage' property from 'Window': Access is denied for this document."
+                }
+              ]
+            }
+          },
+          "executionContextId": 2
+        }
+      }
+    }
+  ]
+}
