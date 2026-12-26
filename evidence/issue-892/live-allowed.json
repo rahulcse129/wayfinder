@@ -1,0 +1,259 @@
+{
+  "version": {
+    "Browser": "Chrome/142.0.7444.176",
+    "Protocol-Version": "1.3",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/142.0.0.0 Safari/537.36",
+    "V8-Version": "14.2.231.21",
+    "WebKit-Version": "537.36 (@c128b60bcfa95fd7050b7241c5289967d4ee077c)",
+    "webSocketDebuggerUrl": "ws://127.0.0.1:9225/devtools/browser/02985f0d-3dfb-4a67-b23d-e22987bd555f"
+  },
+  "state": {
+    "url": "https://wayfinder.soundtransit.onebusawaycloud.com/",
+    "title": "OneBusAway",
+    "text": "Skip to main content\nOneBusAway\nEnglish\nOneBusAway\nStops and Stations\nPlan a Trip\nSearch\nSearch\nClick here for a list of available routes\n+\n−",
+    "storage": "allowed"
+  },
+  "events": [
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 404 ()",
+          "timestamp": 1798266879067.388,
+          "url": "https://wayfinder.soundtransit.onebusawaycloud.com/favicon.png",
+          "networkRequestId": "5456.44"
+        }
+      }
+    },
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "other",
+          "level": "warning",
+          "text": "<meta name=\"apple-mobile-web-app-capable\" content=\"yes\"> is deprecated. Please include <meta name=\"mobile-web-app-capable\" content=\"yes\">",
+          "timestamp": 1798266879723.321,
+          "url": "https://wayfinder.soundtransit.onebusawaycloud.com/"
+        }
+      }
+    },
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 500 ()",
+          "timestamp": 1798266879894.7,
+          "url": "https://wayfinder.soundtransit.onebusawaycloud.com/api/events",
+          "networkRequestId": "5456.50"
+        }
+      }
+    },
+    {
+      "method": "Runtime.consoleAPICalled",
+      "params": {
+        "type": "error",
+        "args": [
+          {
+            "type": "string",
+            "value": "Analytics error:"
+          },
+          {
+            "type": "object",
+            "subtype": "error",
+            "className": "Error",
+            "description": "Error: Error sending event: 500 — {\"error\":\"fetch failed\"}\n    at Uo (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/index.oMjK3M1B.js:560:6801)\n    at Vo (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/index.oMjK3M1B.js:560:7081)\n    at async qo.postEvent (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/index.oMjK3M1B.js:560:9682)",
+            "objectId": "4432244927901970106.2.1",
+            "preview": {
+              "type": "object",
+              "subtype": "error",
+              "description": "Error: Error sending event: 500 — {\"error\":\"fetch failed\"}\n    at Uo (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/index.oMjK3M1B.js:560:6801)\n    at Vo (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/index.oMjK3M1B.js:560:7081)\n    at async qo.postEvent (https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/index.oMjK3M1B.js:560:9682)",
+              "overflow": false,
+              "properties": [
+                {
+                  "name": "upstreamStatus",
+                  "type": "number",
+                  "value": "500"
+                },
+                {
+                  "name": "stack",
+                  "type": "string",
+                  "value": "Error: Error sending event: 500 — {\"error\":\"fetch …_app/immutable/chunks/index.oMjK3M1B.js:560:9682)"
+                },
+                {
+                  "name": "message",
+                  "type": "string",
+                  "value": "Error sending event: 500 — {\"error\":\"fetch failed\"}"
+                }
+              ]
+            }
+          }
+        ],
+        "executionContextId": 2,
+        "timestamp": 1798266879896.065,
+        "stackTrace": {
+          "callFrames": [
+            {
+              "functionName": "postEvent",
+              "scriptId": "27",
+              "url": "https://wayfinder.soundtransit.onebusawaycloud.com/_app/immutable/chunks/index.oMjK3M1B.js",
+              "lineNumber": 559,
+              "columnNumber": 9726
+            }
+          ]
+        }
+      }
+    },
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "rendering",
+          "level": "warning",
+          "text": "[GroupMarkerNotSet(crbug.com/242999)!:A8C09A00DC3F0000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag to opt in to lower security guarantees for trusted content.",
+          "timestamp": 1798266881244.056,
+          "url": "https://wayfinder.soundtransit.onebusawaycloud.com/"
+        }
+      }
+    },
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "rendering",
+          "level": "warning",
+          "text": "[.WebGL-0x55c0189dc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "timestamp": 1798266881244.25,
+          "url": "https://wayfinder.soundtransit.onebusawaycloud.com/"
+        }
+      }
+    },
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "network",
+          "level": "error",
+          "text": "Failed to load resource: the server responded with a status of 501 ()",
+          "timestamp": 1798266881891.035,
+          "url": "https://wayfinder.soundtransit.onebusawaycloud.com/api/oba/ondemand/services-for-location?lat=47.607285790414025&lon=-122.33392238616945&latSpan=0.048782531813003516&lonSpan=0.11715888977050781&geometryDetail=simplified",
+          "networkRequestId": "5456.59"
+        }
+      }
+    },
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "rendering",
+          "level": "warning",
+          "text": "[.WebGL-0x55c0189dc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "timestamp": 1798266881893.167,
+          "url": "https://wayfinder.soundtransit.onebusawaycloud.com/"
+        }
+      }
+    },
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "rendering",
+          "level": "warning",
+          "text": "[.WebGL-0x55c0189dc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "timestamp": 1798266882022.83,
+          "url": "https://wayfinder.soundtransit.onebusawaycloud.com/"
+        }
+      }
+    },
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "rendering",
+          "level": "warning",
+          "text": "[.WebGL-0x55c0189dc00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+          "timestamp": 1798266882483.834,
+          "url": "https://wayfinder.soundtransit.onebusawaycloud.com/"
+        }
+      }
+    },
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "worker",
+          "level": "warning",
+          "text": "Expected value to be of type number, but found null instead.",
+          "timestamp": 1798266882737.317,
+          "url": "blob:https://wayfinder.soundtransit.onebusawaycloud.com/06948c59-0139-43cc-98b4-6b2f9fff81e8",
+          "lineNumber": 0,
+          "stackTrace": {
+            "callFrames": [
+              {
+                "functionName": "evaluate",
+                "scriptId": "3",
+                "url": "blob:https://wayfinder.soundtransit.onebusawaycloud.com/06948c59-0139-43cc-98b4-6b2f9fff81e8",
+                "lineNumber": 0,
+                "columnNumber": 107676
+              }
+            ]
+          },
+          "workerId": "C6B4F0860E491D7CB2B4F5D872C7AA2F"
+        }
+      }
+    },
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "worker",
+          "level": "warning",
+          "text": "Expected value to be of type number, but found null instead.",
+          "timestamp": 1798266882737.67,
+          "url": "blob:https://wayfinder.soundtransit.onebusawaycloud.com/06948c59-0139-43cc-98b4-6b2f9fff81e8",
+          "lineNumber": 0,
+          "stackTrace": {
+            "callFrames": [
+              {
+                "functionName": "evaluate",
+                "scriptId": "3",
+                "url": "blob:https://wayfinder.soundtransit.onebusawaycloud.com/06948c59-0139-43cc-98b4-6b2f9fff81e8",
+                "lineNumber": 0,
+                "columnNumber": 107676
+              }
+            ]
+          },
+          "workerId": "C6B4F0860E491D7CB2B4F5D872C7AA2F"
+        }
+      }
+    },
+    {
+      "method": "Log.entryAdded",
+      "params": {
+        "entry": {
+          "source": "worker",
+          "level": "warning",
+          "text": "Expected value to be of type number, but found null instead.",
+          "timestamp": 1798266882737.852,
+          "url": "blob:https://wayfinder.soundtransit.onebusawaycloud.com/06948c59-0139-43cc-98b4-6b2f9fff81e8",
+          "lineNumber": 0,
+          "stackTrace": {
+            "callFrames": [
+              {
+                "functionName": "evaluate",
+                "scriptId": "3",
+                "url": "blob:https://wayfinder.soundtransit.onebusawaycloud.com/06948c59-0139-43cc-98b4-6b2f9fff81e8",
+                "lineNumber": 0,
+                "columnNumber": 107676
+              }
+            ]
+          },
+          "workerId": "C6B4F0860E491D7CB2B4F5D872C7AA2F"
+        }
+      }
+    }
+  ]
+}
